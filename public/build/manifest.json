@@ -1,0 +1,23 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-DXIOASqx.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BjMeHjpC.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/dashboard-chart.js": {
+    "file": "assets/dashboard-chart-DWbCM6Uf.js",
+    "name": "dashboard-chart",
+    "src": "resources/js/dashboard-chart.js",
+    "isEntry": true
+  }
+}
